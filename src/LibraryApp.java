@@ -152,7 +152,4 @@ public class LibraryApp {
         System.out.println("Book not found");
     }
 
-    public static void main(String[] args) {
-        new LibraryApp().run();
-    }
 }
